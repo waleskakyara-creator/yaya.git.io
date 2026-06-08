@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="frame-src https://open.spotify.com https://*.spotify.com;">
+
+<title>Mariane</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(to bottom, #000000, #1a0000);
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+}
+
+h1{
+    font-size:55px;
+    color:#000000;
+    -webkit-text-stroke: 1px #ff0000;
+    text-shadow:0 0 15px #ff0000;
+    margin-top:20px;
+}
+
+.data{
+    margin-top:15px;
+    font-size:20px;
+    color:#d9d9d9;
+}
+
+.spotify{
+    margin:30px 0;
+}
+
+.contador{
+    margin:30px 0;
+}
+
+.contador h2{
+    color:#ff4d4d;
+    margin-bottom:15px;
+}
+
+.tempo{
+    font-size:30px;
+    font-weight:bold;
+}
+
+.card{
+    background:#290000;
+    border:2px solid #ff0000;
+    border-radius:25px;
+    padding:35px;
+    margin-top:30px;
+    box-shadow:0 0 25px rgba(255,0,0,0.4);
+}
+
+.card h2{
+    color:#ff6b6b;
+    margin-bottom:25px;
+}
+
+.card p{
+    line-height:1.8;
+    font-size:18px;
+    text-align:justify;
+}
+
+.assinatura{
+    margin-top:40px;
+    font-size:24px;
+    color:#ff8080;
+    text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>𝑴𝑨𝑹𝑰𝑨𝑵𝑬 ᥫ᭡</h1>
+
+<p class="data">
+Estamos juntas desde 20/04/2026
+</p>
+
+<div class="spotify">
+    <a href="https://open.spotify.com/track/5WDEUwjWlFnrqOOKpo9RiX"
+       target="_blank"
+       style="
+       display:inline-block;
+       background:#ff0000;
+       color:white;
+       padding:15px 30px;
+       text-decoration:none;
+       border-radius:15px;
+       font-size:18px;
+       font-weight:bold;">
+    </a>
+</div>
+
+<div class="contador">
+<h2>Juntas há:</h2>
+<div class="tempo" id="contador"></div>
+</div>
+
+<div class="card">
+
+<h2>𑣲𝑃𝑎𝑟𝑎 𝑎 𝑚𝑖𝑛ℎ𝑎 𝑓𝑢𝑡𝑢𝑟𝑎 𝑒𝑠𝑝𝑜𝑠𝑎</h2>
+
+<p>
+Minha futura esposa, mesmo com a distância ela nunca foi forte o suficiente para afastar a gente.
+
+<br><br>
+
+Cada dia ao seu lado, mesmo de longe, me fez ter ainda mais certeza de que é você que eu quero. Não é fácil amar assim, contando os dias, lidando com a saudade e com a vontade de te abraçar, mas é justamente isso que torna tudo tão verdadeiro.
+
+<br><br>
+
+Aprendi que o amor não precisa estar perto para ser real. Ele vive nas mensagens, nas ligações, nas risadas compartilhadas pela tela, no “boa noite” antes de dormir e no “bom dia” ao acordar. Vive na confiança que construímos, no respeito, no cuidado e na certeza de que estamos lutando pelo mesmo sonho: o de estarmos juntas de verdade.
+
+<br><br>
+
+Você se tornou meu porto seguro, mesmo à distância. É com você que eu desabafo, sorrio, faço planos e encontro paz. Em meio aos dias difíceis, é o seu apoio que me fortalece, e nos dias felizes é com você que eu quero dividir cada conquista. Obrigada por não soltar minha mão, por ter paciência, por me entender, mesmo quando tudo parece complicado.
+
+<br><br>
+
+A saudade dói, mas ela também prova o quanto a gente se ama. Cada segundo longe de você dói, dá saudades do abraço apertado que eu nunca senti, do olhar sincero e estar ao seu lado.
+
+<br><br>
+
+Quero casar com você todos os dias da minha vida porque é você que eu sempre vou querer do meu lado e encima de mim também hihi.
+
+<br><br>
+
+Eu te amoooo muito minha princesinha. 💕
+</p>
+
+<div class="assinatura">
+𝘊𝘰𝘮 𝘢𝘮𝘰𝘳, 𝘴𝘶𝘢 𝘱𝘳𝘪𝘯𝘤𝘦𝘴𝘢. -`♡´-
+</div>
+
+</div>
+
+</div>
+
+<script>
+const dataInicio = new Date("2026-04-20T00:00:00");
+
+function atualizarContador() {
+    const agora = new Date();
+
+    if (agora < dataInicio) {
+        const diferenca = dataInicio - agora;
+
+        const dias = Math.floor(diferenca / (1000 * 60 * 60 * 24));
+        const horas = Math.floor((diferenca / (1000 * 60 * 60)) % 24);
+        const minutos = Math.floor((diferenca / (1000 * 60)) % 60);
+
+        document.getElementById("contador").innerHTML =
+        `Faltam ${dias} dias, ${horas} horas e ${minutos} minutos`;
+    } else {
+        const diferenca = agora - dataInicio;
+
+        const dias = Math.floor(diferenca / (1000 * 60 * 60 * 24));
+        const horas = Math.floor((diferenca / (1000 * 60 * 60)) % 24);
+        const minutos = Math.floor((diferenca / (1000 * 60)) % 60);
+
+        document.getElementById("contador").innerHTML =
+        `${dias} dias, ${horas} horas e ${minutos} minutos`;
+    }
+}
+
+atualizarContador();
+setInterval(atualizarContador, 60000);
+</script>
+
+</body>
+</html>
